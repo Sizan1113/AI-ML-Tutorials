@@ -1,0 +1,106 @@
+student_id,name,age,gender,city,department,study_hours,attendance_pct,exam_score,enrollment_date,result
+S001,Sneha Magar,24,Female,Lalitpur,Civil Engineering,1.4,90,38,2024-12-20,Fail
+S002,Anjali Magar,18,Female,Bhaktapur,Civil Engineering,3.8,60,51,2026-06-28,Pass
+S003,Aarav Magar,25,Male,Dhangadhi,Computer Engineering,3.2,59,48,2026-06-28,Pass
+S004,Manisha Shrestha,22,Female,Kathmandu,BCA,5.2,98,77,2025-10-20,Pass
+S005,Kiran Shrestha,,Male,Dhangadhi,Computer Engineering,1.5,55,54,2026-05-03,Pass
+S006,Diksha Poudel,21,Female,Lalitpur,Civil Engineering,2.4,95,55,2026-02-04,Pass
+S007,Bikash Chaudhary,25,Male,Kathmandu,BCA,,88,89,2025-06-11,Pass
+S008,Anjali Joshi,19,Female,Biratnagar,BSc CSIT,2.1,70,45,2024-10-10,Pass
+S009,Sunita Thapa,25,Female,Lalitpur,BIT,6.9,89,86,2026-04-14,Pass
+S010,Sagar Poudel,21,Male,Pokhara,BCA,3.3,,48,2025-10-23,Pass
+S011,Anish Acharya,23,Male,,BIT,6.3,83,89,2025-03-24,Pass
+S012,Saurav Karki,19,Male,Bhaktapur,Computer Engineering,4.3,55,57,2024-09-02,Pass
+S013,Ramesh Bhandari,25,Male,Dhangadhi,Civil Engineering,6.1,59,65,2026-03-08,Pass
+S014,Aayusha Thapa,25,Female,Bhaktapur,Computer Engineering,4.2,70,50,2024-11-08,Pass
+S015,Aayusha Sharma,18,Female,Kathmandu,BSc CSIT,4.8,77,53,2025-07-14,Pass
+S016,Anjali Karki,21,Female,Bhaktapur,BIT,5.7,61,,2025-11-03,Pass
+S017,Diksha Bhandari,19,Female,Dhangadhi,Computer Engineering,1.4,66,44,2024-09-21,Pass
+S018,Diksha Acharya,18,Female,Bhaktapur,Civil Engineering,4.7,89,65,2025-09-21,Pass
+S019,Sabina Rai,20,Female,Kathmandu,BSc CSIT,,68,74,2025-04-29,Pass
+S020,Saurav Adhikari,22,Male,Biratnagar,BIT,6.5,84,57,2026-06-09,Pass
+S021,Aarav Basnet,18,Male,Biratnagar,BCA,5.2,64,66,2024-09-28,Pass
+S022,Sanjana Karki,,Female,Dhangadhi,Computer Engineering,0.8,85,45,2025-02-07,Pass
+S023,Deepak Chaudhary,19,Male,Dhangadhi,BIT,0.9,59,25,2024-09-10,Fail
+S024,Suman Karki,23,Male,Bhaktapur,BCA,4.5,81,62,2025-04-02,Pass
+S025,Yogesh Shrestha,23,Male,Kathmandu,BSc CSIT,2.2,63,43,2026-04-29,Pass
+S026,Ramesh Gurung,19,Male,Dhangadhi,BCA,7.0,61,75,2024-12-14,Pass
+S027,Diksha Joshi,20,Female,Dhangadhi,BCA,6.6,59,68,2026-04-19,Pass
+S028,Riya Gurung,18,Female,Biratnagar,Computer Engineering,6.9,96,74,2024-12-16,Pass
+S029,Saurav Thapa,22,Male,Biratnagar,BCA,2.2,61,32,2025-02-25,Fail
+S030,Manisha Joshi,25,Female,Kathmandu,Computer Engineering,5.0,71,67,2026-05-12,Pass
+S031,Aarav Rai,20,Male,Bhaktapur,BSc CSIT,3.3,72,59,2026-02-16,Pass
+S032,Binita Bhandari,18,Female,Kathmandu,Civil Engineering,5.1,90,72,2026-02-10,Pass
+S033,Yogesh Karki,20,Male,,BCA,0.7,78,33,2024-09-10,Fail
+S034,Nisha Poudel,21,Female,Lalitpur,BIT,6.3,68,74,2025-09-21,Pass
+S035,Sunita Sharma,20,Female,Pokhara,Computer Engineering,6.8,64,77,2025-01-31,Pass
+S036,Binita Gurung,24,Female,Lalitpur,Civil Engineering,5.3,76,65,2026-07-20,Pass
+S037,Diksha Shrestha,25,Female,Lalitpur,Civil Engineering,1.2,57,29,2025-03-17,Fail
+S038,Nisha Joshi,24,Female,Lalitpur,Computer Engineering,0.7,67,,2025-05-13,Fail
+S039,Yogesh Joshi,23,Male,Kathmandu,BCA,2.8,87,41,2025-01-30,Pass
+S040,Sunita Acharya,18,Female,Dhangadhi,BSc CSIT,4.3,71,74,2025-07-20,Pass
+S041,Prabin Acharya,19,Male,Dhangadhi,Civil Engineering,5.2,75,47,2025-04-18,Pass
+S042,Anjali Gurung,18,Female,Lalitpur,BSc CSIT,0.8,82,51,2024-10-11,Pass
+S043,Prabin Rai,19,Male,Dhangadhi,BCA,,76,65,2026-06-14,Pass
+S044,Nisha Chaudhary,22,Female,Bhaktapur,BSc CSIT,3.2,80,54,2026-06-12,Pass
+S045,Saurav Poudel,22,Male,Dhangadhi,Computer Engineering,6.6,98,83,2025-06-08,Pass
+S046,Manisha Sharma,23,Female,Pokhara,BSc CSIT,2.4,82,37,2026-06-23,Fail
+S047,Aayusha Joshi,20,Female,Lalitpur,BIT,1.9,85,61,2026-06-11,Pass
+S048,Riya Bista,19,Female,Biratnagar,BCA,4.6,76,40,2025-03-19,Pass
+S049,Sagar Gurung,25,Male,Pokhara,BSc CSIT,5.7,64,74,2026-05-07,Pass
+S050,Bikash Rai,24,Male,Pokhara,Civil Engineering,4.2,100,62,2024-12-30,Pass
+S051,Prabin Basnet,19,Male,Bhaktapur,Civil Engineering,4.8,55,70,2026-07-14,Pass
+S052,Anish Bista,21,Male,Pokhara,Civil Engineering,3.9,,35,2025-11-19,Fail
+S053,Sagar Magar,25,Male,Dhangadhi,BSc CSIT,4.8,90,49,2025-01-10,Pass
+S054,Nabin Sharma,25,Male,Bhaktapur,BCA,5.3,85,57,2026-01-16,Pass
+S055,Sneha Thapa,22,Female,Lalitpur,BCA,3.6,70,58,2025-06-24,Pass
+S056,Prabin Shrestha,20,Male,Bhaktapur,BSc CSIT,6.3,60,73,2026-07-12,Pass
+S057,Sanjana Bista,25,Female,Kathmandu,Civil Engineering,1.5,68,37,2025-10-05,Fail
+S058,Deepak Adhikari,18,Male,Pokhara,Computer Engineering,3.0,92,58,2025-07-27,Pass
+S059,Anish Shrestha,24,Male,Pokhara,Civil Engineering,2.4,79,58,2025-05-07,Pass
+S060,Aayusha Adhikari,24,Female,Biratnagar,BSc CSIT,3.3,56,22,2025-01-17,Fail
+S061,Diksha Chaudhary,24,Female,Kathmandu,BSc CSIT,6.0,63,87,2024-12-17,Pass
+S062,Manisha Basnet,18,Female,Pokhara,BCA,6.1,66,69,2025-03-05,Pass
+S063,Sneha Adhikari,24,Female,Kathmandu,BSc CSIT,3.5,76,47,2024-08-20,Pass
+S064,Sunita Magar,23,Female,Biratnagar,Computer Engineering,5.4,58,47,2026-05-30,Pass
+S065,Anjali Bhandari,18,Female,Bhaktapur,Civil Engineering,0.8,56,27,2025-11-28,Fail
+S066,Suman Gurung,,Male,Biratnagar,BCA,4.9,91,62,2025-08-13,Pass
+S067,Suman Bista,20,Male,Kathmandu,BIT,1.6,93,56,2024-08-27,Pass
+S068,Riya Joshi,24,Female,Biratnagar,Civil Engineering,6.5,91,72,2024-10-17,Pass
+S069,Prabin Bhandari,22,Male,Dhangadhi,Computer Engineering,4.3,95,64,2025-07-22,Pass
+S070,Binita Adhikari,23,Female,Dhangadhi,BCA,4.0,97,,2024-08-13,Pass
+S071,Prabin Poudel,25,Male,Pokhara,Civil Engineering,6.0,86,98,2026-01-17,Pass
+S072,Prabin Thapa,25,Male,Pokhara,BIT,6.8,72,97,2025-05-02,Pass
+S073,Diksha Karki,25,Female,Pokhara,BIT,2.6,70,44,2026-04-17,Pass
+S074,Manisha Thapa,18,Female,Lalitpur,Civil Engineering,4.8,76,59,2025-12-13,Pass
+S075,Anish Bhandari,22,Male,Dhangadhi,Civil Engineering,1.9,71,40,2024-10-27,Pass
+S076,Binita Magar,25,Female,Biratnagar,BSc CSIT,2.1,81,57,2026-05-24,Pass
+S077,Sagar Rai,21,Male,Biratnagar,Civil Engineering,5.1,83,67,2025-06-10,Pass
+S078,Yogesh Bista,25,Male,,BIT,4.8,78,70,2025-07-05,Pass
+S079,Saurav Shrestha,19,Male,Lalitpur,Computer Engineering,2.8,84,55,2026-01-31,Pass
+S080,Riya Chaudhary,20,Female,Bhaktapur,BSc CSIT,6.7,99,84,2025-05-11,Pass
+S081,Suman Sharma,21,Male,Bhaktapur,BCA,5.2,88,55,2025-01-31,Pass
+S082,Manisha Rai,20,Female,Kathmandu,Computer Engineering,2.5,100,41,2026-02-18,Pass
+S083,Sanjana Sharma,19,Female,Dhangadhi,BCA,2.4,63,44,2025-11-24,Pass
+S084,Sunita Rai,20,Female,Lalitpur,BSc CSIT,,76,52,2024-11-25,Pass
+S085,Nisha Thapa,18,Female,Bhaktapur,BIT,5.8,80,57,2025-06-08,Pass
+S086,Aayusha Basnet,19,Female,Dhangadhi,BIT,1.1,70,40,2026-04-26,Pass
+S087,Diksha Magar,22,Female,Lalitpur,BIT,2.0,88,40,2026-04-28,Pass
+S088,Yogesh Thapa,21,Male,Lalitpur,Computer Engineering,0.9,61,53,2025-01-08,Pass
+S089,Nabin Chaudhary,25,Male,Lalitpur,Computer Engineering,2.1,90,43,2025-03-26,Pass
+S090,Pratiksha Bista,25,Female,Biratnagar,Civil Engineering,2.4,73,44,2025-04-28,Pass
+S091,Manisha Karki,21,Female,Kathmandu,BIT,5.6,95,62,2025-03-19,Pass
+S092,Anish Rai,20,Male,Kathmandu,Civil Engineering,4.7,72,59,2025-06-11,Pass
+S093,Diksha Rai,25,Female,Biratnagar,BSc CSIT,4.4,,73,2025-05-06,Pass
+S094,Sanjana Thapa,25,Female,Dhangadhi,Computer Engineering,3.8,86,55,2025-10-17,Pass
+S095,Sneha Joshi,18,Female,Dhangadhi,Computer Engineering,5.3,93,77,2025-01-27,Pass
+S096,Sabina Sharma,25,Female,Bhaktapur,BIT,3.6,96,,2025-10-21,Pass
+S097,Pratiksha Joshi,24,Female,Lalitpur,Computer Engineering,4.6,86,70,2025-01-12,Pass
+S098,Riya Poudel,25,Female,Biratnagar,BSc CSIT,2.6,99,63,2026-02-15,Pass
+S099,Bikash Basnet,24,Male,Biratnagar,BIT,0.7,60,35,2025-11-17,Fail
+S100,Sneha Acharya,23,Female,Biratnagar,BSc CSIT,3.2,67,49,2024-09-22,Pass
+S003,Aarav Magar,25,Male,Dhangadhi,Computer Engineering,3.2,59,48,2026-06-28,Pass
+S013,Ramesh Bhandari,25,Male,Dhangadhi,Civil Engineering,6.1,59,65,2026-03-08,Pass
+S040,Sunita Acharya,18,Female,Dhangadhi,BSc CSIT,4.3,71,74,2025-07-20,Pass
+S059,Anish Shrestha,24,Male,Pokhara,Civil Engineering,2.4,79,58,2025-05-07,Pass
+S090,Pratiksha Bista,25,Female,Biratnagar,Civil Engineering,2.4,73,44,2025-04-28,Pass
